@@ -1,0 +1,41 @@
+/* Selector universal. Se aplica a todo */
+* {
+  color: #111;
+  font-family: monospace;
+}
+
+header {
+  height: 80vh;
+  background-image: url(../img/cabecera.jpg);
+  background-size: cover;
+  background-position: bottom right;
+  background-attachment: fixed;
+}
+
+h1,
+h2 {
+  font-family: cursive;
+  color: gold;
+}
+
+h2 {
+  background-color: navy;
+}
+
+h2 > i {
+  color: gold;
+}
+
+#menu > ul > li > a {
+  text-decoration: none;
+  font-weight: bold;
+}
+
+footer {
+  background-color: navy;
+}
+
+footer > p,
+footer > p > a {
+  color: white;
+}
