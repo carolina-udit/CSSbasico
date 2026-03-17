@@ -1,7 +1,7 @@
 /* Selector universal. Se aplica a todo */
 * {
   color: #111;
-  font-family: monospace;
+  font-family: "Lato", sans-serif;
 }
 
 header {
@@ -14,8 +14,15 @@ header {
 
 h1,
 h2 {
-  font-family: cursive;
+  font-family: "Cormorant Garamond", serif;
   color: gold;
+}
+
+h1 {
+  font-size: 6rem;
+  background-image: linear-gradient(gold,navy);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
 }
 
 h2 {
