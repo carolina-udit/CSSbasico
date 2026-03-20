@@ -1,15 +1,26 @@
 /* Selector universal. Se aplica a todo */
 * {
+  margin: 0;
+  box-sizing: border-box;
   color: #111;
   font-family: "Lato", sans-serif;
 }
 
+img{
+  width: 100%;
+  vertical-align: middle;
+}
+
 header {
-  height: 80vh;
+  height: calc(100vh - 3rem);
   background-image: url(../img/cabecera.jpg);
   background-size: cover;
   background-position: bottom right;
   background-attachment: fixed;
+  /* Contenedor flexible para que se coloque verticalmente el h1 */
+  display: flex;
+  align-items: center;
+  padding-left: 2rem;
 }
 
 h1,
@@ -33,9 +44,26 @@ h2 > i {
   color: gold;
 }
 
+/* Maquetación del menú */
+#menu > ul {
+  display: flex;
+  justify-content: space-between;
+  padding-left: 0;
+  list-style: none;
+  height: 3rem;
+  align-items: center;
+  padding: 0 2rem;
+  background-color: navy;
+}
+
 #menu > ul > li > a {
   text-decoration: none;
   font-weight: bold;
+  color: white;
+}
+
+section {
+  min-height: 100vh;
 }
 
 footer {
