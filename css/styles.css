@@ -38,10 +38,19 @@ h1 {
 
 h2 {
   background-color: navy;
+  padding: 2rem;
+  /* Separación de las letras */
+  letter-spacing: 0.2em;
+  /* Margen negativo para que ocupe todo el padding de la sección */
+  margin: 0 -2rem;
 }
 
 h2 > i {
   color: gold;
+}
+
+p {
+  margin: 1rem 0;
 }
 
 /* Maquetación del menú */
@@ -64,6 +73,39 @@ h2 > i {
 
 section {
   min-height: 100vh;
+  padding: 0 2rem;
+}
+
+/* Maquetación de la primera sección */
+#ciudad > div {
+  display: flex;
+  align-items: center;
+  gap: 2rem;
+}
+
+#ciudad > div > * {
+  flex: 1;
+}
+
+#ciudad > div > figure {
+  border-radius: 10px;
+  overflow: hidden;
+}
+
+#ciudad > div > figure:hover > img {
+  transform: scale(1.1);
+  filter: grayscale(100%);
+  transition: 0.5s;
+}
+
+#transportes > div {
+  display: flex;
+  align-items: center;
+  gap: 2rem;
+}
+
+#transportes > div > figure {
+  flex: 1;
 }
 
 footer {
