@@ -54,6 +54,12 @@ p {
 }
 
 /* Maquetación del menú */
+#menu {
+  position: sticky;
+  top: 0;
+  z-index: 2;
+}
+
 #menu > ul {
   display: flex;
   justify-content: space-between;
@@ -74,6 +80,7 @@ p {
 section {
   min-height: 100vh;
   padding: 0 2rem;
+  scroll-margin-top: 3rem;
 }
 
 /* Maquetación de la primera sección */
@@ -87,15 +94,59 @@ section {
   flex: 1;
 }
 
-#ciudad > div > figure {
+#ciudad > div > figure,
+#propuestas > div > figure {
   border-radius: 10px;
   overflow: hidden;
 }
 
-#ciudad > div > figure:hover > img {
+#ciudad > div > figure:hover > img,
+#propuestas > div > figure:hover > img {
   transform: scale(1.1);
   filter: grayscale(100%);
   transition: 0.5s;
+}
+
+/* Maquetación de la galería de propuestas */
+#propuestas > div {
+  display: flex;
+  gap: 2rem;
+  flex-wrap: wrap;
+}
+
+#propuestas > div > figure {
+  position: relative;
+  flex: 1 1 250px;
+}
+
+#propuestas > div > figure > img {
+  height: 100%;
+  object-fit: cover;
+  object-position: center;
+}
+
+#propuestas > div > figure > figcaption {
+  position: absolute;
+  background-color: rgba(0, 0 ,255, 0.5);
+  z-index: 1;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  opacity: 0;
+}
+
+#propuestas > div > figure > figcaption > a {
+  color: #FFFFFF;
+  text-align: center;
+}
+
+#propuestas > div > figure:hover > figcaption {
+  opacity: 1;
+  transition: 1s;
 }
 
 #transportes > div {
