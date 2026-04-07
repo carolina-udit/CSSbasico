@@ -167,3 +167,42 @@ footer > p,
 footer > p > a {
   color: white;
 }
+
+
+/* MEDIA QUERIES */
+@media screen and (max-width: 950px) {
+  /* Estilos que cambian para pantallas de menos de 950px de ancho */
+  #ciudad > div {
+    flex-direction: column;
+  }
+
+  #propuestas > div > figure {
+    flex: 1 1 200px;
+  }
+}
+
+@media screen and (max-width: 500px) {
+  #transportes > div {
+    flex-direction: column;
+  }
+
+  h1 {
+    font-size: 4rem;
+  }
+
+  /* Maquetación del menú */
+  #menu > ul {
+    flex-direction: column;
+    align-items: flex-start;
+    height: 5rem;
+    justify-content: center;
+  }
+
+  header {
+    height: calc(100vh - 5rem);
+  }
+
+  section {
+    scroll-margin-top: 5rem;
+  }
+}
